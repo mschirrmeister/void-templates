@@ -1,6 +1,6 @@
 # Template file for 'tsshd'
 pkgname=tsshd
-version=0.1.10
+version=0.1.11
 revision=1
 build_style=go
 go_import_path="github.com/trzsz/tsshd"
@@ -10,7 +10,7 @@ maintainer="Marco Schirrmeister <mschirrmeister@gmail.com>"
 license="MIT"
 homepage="https://github.com/trzsz/tsshd"
 distfiles="https://github.com/trzsz/tsshd/archive/v${version}.tar.gz"
-checksum=32b4026724acb076514fe00ab380ab8f3167af6ab3568787a6c4db57be0fced0
+checksum=60319f03c32f63edab931ea95abbd515f34d82fe2cd961e633eae8a609d8beea
 
 # Hardening - Pure static Go build
 export CGO_ENABLED=0
